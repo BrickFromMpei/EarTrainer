@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">EarTrainer</string>
+
+    <string name="title_intervals">Интервалы</string>
+    <string name="level_number">Уровень %1$d</string>
+    <string name="level_meta">%1$s • %2$s • %3$d вопр. • порог %4$d%%</string>
+    <string name="best_accuracy">Лучшая точность: %1$d%%</string>
+    <string name="locked_hint">Пройдите предыдущий уровень</string>
+
+    <string name="preparing">Подготовка…</string>
+    <string name="play">Сыграть</string>
+    <string name="tap_to_replay">Нажмите, чтобы прослушать снова</string>
+    <string name="which_interval">Какой это интервал?</string>
+    <string name="answer_correct">Верно!</string>
+    <string name="answer_incorrect">Неверно</string>
+    <string name="correct_answer">Правильный ответ: %1$s</string>
+    <string name="play_difference">Прослушать разницу</string>
+    <string name="next">Далее</string>
+    <string name="back">Назад</string>
+
+    <string name="title_results">Результаты</string>
+    <string name="results_level_done">Результаты</string>
+    <string name="passed">Уровень пройден!</string>
+    <string name="not_passed">Порог не достигнут</string>
+    <string name="stat_accuracy">Точность</string>
+    <string name="stat_accuracy_value">%1$d%% (порог %2$d%%)</string>
+    <string name="stat_correct">Правильных</string>
+    <string name="stat_correct_value">%1$d / %2$d</string>
+    <string name="stat_streak">Макс. серия</string>
+    <string name="stat_avg_time">Среднее время</string>
+    <string name="stat_avg_time_value">%1$d мс</string>
+    <string name="common_confusions">Частые путаницы</string>
+    <string name="confusion_line">%1$s → %2$s  (%3$d)</string>
+    <string name="retry">Повторить</string>
+    <string name="to_levels">К уровням</string>
+    <string name="no_data">Нет данных</string>
+
+    <string name="preview_title">Разминка</string>
+    <string name="preview_subtitle">Прослушайте каждый интервал уровня (%1$s). Нажмите кнопку, чтобы послушать.</string>
+    <string name="preview_base_note">Опорная нота</string>
+    <string name="preview_change_note">Сменить опорную ноту</string>
+    <string name="start_exercise">Начать упражнение</string>
+</resources>

@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">EarTrainer</string>
+
+    <string name="title_intervals">Intervals</string>
+    <string name="level_number">Level %1$d</string>
+    <string name="level_meta">%1$s • %2$s • %3$d questions • pass at %4$d%%</string>
+    <string name="best_accuracy">Best accuracy: %1$d%%</string>
+    <string name="locked_hint">Complete the previous level</string>
+
+    <string name="preparing">Preparing…</string>
+    <string name="play">Play</string>
+    <string name="tap_to_replay">Tap to listen again</string>
+    <string name="which_interval">Which interval is it?</string>
+    <string name="answer_correct">Correct!</string>
+    <string name="answer_incorrect">Wrong</string>
+    <string name="correct_answer">Correct answer: %1$s</string>
+    <string name="play_difference">Hear the difference</string>
+    <string name="next">Next</string>
+    <string name="back">Back</string>
+
+    <string name="title_results">Results</string>
+    <string name="results_level_done">Results</string>
+    <string name="passed">Level passed!</string>
+    <string name="not_passed">Below the threshold</string>
+    <string name="stat_accuracy">Accuracy</string>
+    <string name="stat_accuracy_value">%1$d%% (pass at %2$d%%)</string>
+    <string name="stat_correct">Correct</string>
+    <string name="stat_correct_value">%1$d / %2$d</string>
+    <string name="stat_streak">Best streak</string>
+    <string name="stat_avg_time">Avg. time</string>
+    <string name="stat_avg_time_value">%1$d ms</string>
+    <string name="common_confusions">Frequent confusions</string>
+    <string name="confusion_line">%1$s → %2$s  (%3$d)</string>
+    <string name="retry">Retry</string>
+    <string name="to_levels">To levels</string>
+    <string name="no_data">No data</string>
+
+    <string name="preview_title">Warm-up</string>
+    <string name="preview_subtitle">Listen to each interval of the level (%1$s). Tap a button to play it.</string>
+    <string name="preview_base_note">Base note</string>
+    <string name="preview_change_note">Change note</string>
+    <string name="start_exercise">Start exercise</string>
+</resources>
